@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SmartNote — Rich-Text Notes, Kanban Boards &amp; Tools for Windows</title>
+  <meta name="description" content="SmartNote is a fast, local-first Windows desktop notes app with rich-text formatting, Kanban boards, tables, built-in image editing, PDF export, and developer tools.">
+  <link rel="icon" href="./favicon.ico" sizes="any">
+  <link rel="icon" href="./assets/smartnote-logo.png" type="image/png">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <img src="./assets/smartnote-logo.png" alt="" width="32" height="32" class="brand-logo">
+        <span class="brand-name">SmartNote</span>
+        <span class="brand-tag">for Windows</span>
+      </a>
+
+      <nav aria-label="Primary navigation" class="main-nav">
+        <ul class="nav-list">
+          <li><a href="#features">Features</a></li>
+          <li><a href="#boards">Boards</a></li>
+          <li><a href="#tools">Tools</a></li>
+          <li><a href="#shortcuts">Shortcuts</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <a class="btn btn-primary btn-sm" href="./downloads/SmartNote-Setup.exe" download="SmartNote-Setup.exe">
+        Download Setup
+      </a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero -->
+    <section id="top" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="pill">v1.0.0 · Windows 10/11 (x64) · 100% Local SQLite</p>
+          <h1>Rich-text notes, Kanban boards, and built-in tools—all on your PC.</h1>
+          <p class="hero-lead">
+            SmartNote combines a three-pane rich-text workspace, Zoho-style Kanban boards with custom stages,
+            tables, an inline image editor, PDF export, and developer utilities in one fast, private desktop app.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary btn-lg" href="./downloads/SmartNote-Setup.exe" download="SmartNote-Setup.exe">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                <polyline points="7 10 12 15 17 10"/>
+                <line x1="12" y1="15" x2="12" y2="3"/>
+              </svg>
+              Download Installer (.exe)
+            </a>
+            <a class="btn btn-ghost btn-lg" href="#features">Explore all features</a>
+          </div>
+
+          <p class="hero-meta">
+            <code>SmartNote-Setup.exe</code> · 59.8 MB · Self-contained (no .NET install required) · Zero telemetry
+          </p>
+        </div>
+
+        <figure class="hero-media">
+          <img
+            src="./assets/hero-workspace.jpg"
+            alt="SmartNote three-pane Windows desktop workspace showing dark sidebar, searchable note list, and rich-text editor with formatted list, table, and image"
+            width="1344"
+            height="756"
+            fetchpriority="high">
+        </figure>
+      </div>
+    </section>
+
+    <!-- Core Features -->
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Everything Built In</p>
+          <h2>Designed for focused writing, visual planning, and everyday utilities</h2>
+          <p class="section-sub">
+            No accounts, subscriptions, or cloud lock-in. Your notes live in a single local SQLite database that you can move to any folder.
+          </p>
+        </div>
+
+        <div class="card-grid">
+          <article class="feature-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
+            </div>
+            <h3>Rich-Text Editor</h3>
+            <p>Format with custom fonts, sizes, bold, italic, underline, strikethrough, sub/superscript, text &amp; highlight colors, bullets, numbering, line spacing, and single-undo Find &amp; Replace.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>
+            </div>
+            <h3>Notebooks, Tags &amp; Search</h3>
+            <p>Organize into Notebooks or Unfiled, star Favorites, pin priority notes to the top, attach #tags, and filter in real time across titles, body text, and tags.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M3 9h18"/><path d="M3 15h18"/><path d="M9 3v18"/><path d="M15 3v18"/></svg>
+            </div>
+            <h3>Native Tables in Notes</h3>
+            <p>Insert tables from an interactive 6×8 grid picker or custom size dialog. Right-click or use the ribbon to add/delete rows &amp; columns and toggle header shading.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/></svg>
+            </div>
+            <h3>Built-In Image Editor</h3>
+            <p>Double-click or right-click any image in a note to crop interactively, rotate 90°, flip, resize display width, adjust brightness &amp; contrast, apply B&amp;W/Sepia, or save as PNG/JPG.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><path d="M12 18v-6"/><path d="m9 15 3 3 3-3"/></svg>
+            </div>
+            <h3>PDF Export &amp; Printing</h3>
+            <p>Export a single note or all visible notes to crisp A4 PDFs with formatting, tables, and embedded images preserved, or print directly with <code>Ctrl+P</code>.</p>
+          </article>
+
+          <article class="feature-card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></svg>
+            </div>
+            <h3>Custom Storage Folder</h3>
+            <p>Autosaves cleanly to local SQLite in WAL mode. Point SmartNote to any local or synced folder (like OneDrive or Dropbox) anytime from Settings.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Boards Showcase -->
+    <section id="boards" class="section section-dark">
+      <div class="container split-showcase">
+        <div class="showcase-text">
+          <p class="eyebrow eyebrow-light">Kanban Boards</p>
+          <h2>Organize ideas visually with custom Boards &amp; Stages</h2>
+          <p>
+            Switch seamlessly from notebooks to Kanban boards right from the sidebar. Define custom workflow stages,
+            create new cards or add existing notes, and drag cards across stages as work progresses.
+          </p>
+          <ul class="check-list">
+            <li><strong>Custom Stages:</strong> Add, rename, reorder left/right, or delete columns per board.</li>
+            <li><strong>Drag &amp; Drop Cards:</strong> Move cards between stages or reorder within a column with instant SQLite persistence.</li>
+            <li><strong>Card Colors &amp; View Icon:</strong> Choose from 8 card colors, and click the card's eye icon (or double-click) to open the full rich-text note editor.</li>
+            <li><strong>Responsive Layout:</strong> Resizable panes and automatic rail collapsing keep boards clear on any screen size.</li>
+          </ul>
+        </div>
+
+        <figure class="showcase-media">
+          <img
+            src="./assets/boards-kanban.jpg"
+            alt="SmartNote Boards Kanban mode showing custom columns Ideas, In Progress, Review, and Done with color-coded cards and drag-and-drop"
+            width="1344"
+            height="756"
+            loading="lazy">
+        </figure>
+      </div>
+    </section>
+
+    <!-- Tools & Image Editor Showcase -->
+    <section id="tools" class="section">
+      <div class="container split-showcase split-reverse">
+        <div class="showcase-text">
+          <p class="eyebrow">Built-In Tools &amp; Image Editor</p>
+          <h2>Inspect JSON, preview HTML, diff notes, and edit images without leaving SmartNote</h2>
+          <p>
+            The top <strong>Tools</strong> menu includes everyday developer and writing utilities that load directly from
+            your active note or selection and can insert formatted results right back in.
+          </p>
+
+          <div class="tool-tabs" role="tablist" aria-label="SmartNote built-in tools">
+            <button type="button" role="tab" class="tab-btn is-active" aria-selected="true" data-tab="structured">JSON &amp; XML</button>
+            <button type="button" role="tab" class="tab-btn" aria-selected="false" data-tab="html">HTML Preview</button>
+            <button type="button" role="tab" class="tab-btn" aria-selected="false" data-tab="diff">Text Compare</button>
+            <button type="button" role="tab" class="tab-btn" aria-selected="false" data-tab="utils">Converters &amp; Image</button>
+          </div>
+
+          <div class="tab-panel" id="tab-panel">
+            <h3>JSON &amp; XML Viewers</h3>
+            <p>Pretty-print, minify, validate syntax errors, and browse nodes in an expandable Tree View with one-click copy or insert into note.</p>
+          </div>
+        </div>
+
+        <figure class="showcase-media">
+          <img
+            src="./assets/tools-collage.jpg"
+            alt="SmartNote Image Editor, JSON Explorer, Text Compare diff view, and A4 PDF Export preview"
+            width="1344"
+            height="756"
+            loading="lazy">
+        </figure>
+      </div>
+    </section>
+
+    <!-- Shortcuts & Specs -->
+    <section id="shortcuts" class="section section-muted">
+      <div class="container specs-grid">
+        <div class="spec-card">
+          <h2>Keyboard Shortcuts</h2>
+          <p class="spec-lead">Work quickly without lifting your hands, plus press <code>F1</code> anytime for the full built-in Help Guide.</p>
+          <dl class="shortcut-list">
+            <div><dt><kbd>Ctrl</kbd> + <kbd>N</kbd></dt><dd>Create a new note</dd></div>
+            <div><dt><kbd>Ctrl</kbd> + <kbd>F</kbd> / <kbd>H</kbd></dt><dd>Find / Find &amp; Replace in note</dd></div>
+            <div><dt><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>F</kbd></dt><dd>Focus notes search box</dd></div>
+            <div><dt><kbd>Ctrl</kbd> + <kbd>P</kbd></dt><dd>Print active note</dd></div>
+            <div><dt><kbd>Ctrl</kbd> + <kbd>B</kbd> / <kbd>I</kbd> / <kbd>U</kbd></dt><dd>Bold, Italic, Underline</dd></div>
+            <div><dt><kbd>F1</kbd></dt><dd>Open searchable Help Guide</dd></div>
+          </dl>
+        </div>
+
+        <div class="spec-card">
+          <h2>Installer &amp; Requirements</h2>
+          <p class="spec-lead">Everything needed to run SmartNote is bundled inside the Windows setup executable.</p>
+          <ul class="check-list check-list-dark">
+            <li><strong>Operating System:</strong> Windows 10 or Windows 11 (64-bit)</li>
+            <li><strong>Runtime Included:</strong> Self-contained .NET 9 Windows Desktop runtime</li>
+            <li><strong>Permissions:</strong> Per-user install to <code>%LocalAppData%\Programs\SmartNote</code> (no admin prompt needed)</li>
+            <li><strong>Storage:</strong> Local SQLite database (<code>smartnote.db</code>), customizable folder via Settings</li>
+            <li><strong>Clean Uninstall:</strong> Registered in Windows Installed Apps; uninstall preserves your notes</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section">
+      <div class="container faq-container">
+        <div class="section-head">
+          <p class="eyebrow">Frequently Asked Questions</p>
+          <h2>Common questions about SmartNote</h2>
+        </div>
+
+        <div class="faq-list">
+          <details name="faq" open>
+            <summary>Where are my notes saved, and can I change the folder?</summary>
+            <p>By default, all notes, notebooks, boards, stages, tags, and embedded images are saved locally in <code>%APPDATA%\SmartNote\smartnote.db</code>. You can choose a different folder (such as a OneDrive or Dropbox folder) anytime via <strong>Settings → Notes Storage Folder...</strong>.</p>
+          </details>
+
+          <details name="faq">
+            <summary>Do I need to install .NET 9 or anything else before running the installer?</summary>
+            <p>No. <code>SmartNote-Setup.exe</code> bundles the self-contained .NET 9 Windows Desktop runtime and SQLite engine, so it works out of the box on any Windows 10 or Windows 11 (x64) PC.</p>
+          </details>
+
+          <details name="faq">
+            <summary>Does SmartNote send my notes or data to any external server?</summary>
+            <p>Never. SmartNote is 100% local-only with zero accounts, zero analytics, and zero cloud sync calls.</p>
+          </details>
+
+          <details name="faq">
+            <summary>What happens to my notes if I uninstall SmartNote?</summary>
+            <p>Uninstalling removes the application files, Start Menu/Desktop shortcuts, and Windows registry entry while leaving your notes database untouched so your data stays safe.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom Download CTA -->
+    <section class="cta-banner">
+      <div class="container cta-inner">
+        <div>
+          <h2>Ready to organize your notes locally?</h2>
+          <p>Download SmartNote Setup for Windows 10/11 (x64) and start writing in seconds.</p>
+        </div>
+        <a class="btn btn-light btn-lg" href="./downloads/SmartNote-Setup.exe" download="SmartNote-Setup.exe">
+          Download SmartNote-Setup.exe (59.8 MB)
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="./assets/smartnote-logo.png" alt="" width="24" height="24">
+        <span>SmartNote · Local Notes, Boards &amp; Tools for Windows</span>
+      </div>
+      <p class="footer-copy">Built with .NET 9, WPF &amp; SQLite · <a href="#top">Back to top</a></p>
+    </div>
+  </footer>
+</body>
+</html>
